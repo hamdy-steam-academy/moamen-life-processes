@@ -123,3 +123,10 @@ footer .credit{font-family:"Cairo",serif;font-size:15px;color:var(--brand);font-
 
 .opt.sel{background:#eef4ff;border-color:#4b7bec;color:#1b3a8c;font-weight:700}
 .noscript{background:#fdecea;color:#8c2318;padding:14px;border-radius:12px;margin:14px}
+
+/* equations */
+.eq{display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;align-items:center;direction:ltr;
+    font-family:ui-sans-serif,system-ui;font-weight:700;font-size:clamp(14px,4.2vw,19px);
+    background:#f2faf7;border:1px solid #d6ece5;border-radius:14px;padding:12px 10px;color:#123a33}
+.eq .arrow{color:#0d6e63;font-size:clamp(12px,3.2vw,15px);font-weight:800}
+.eq .energy{color:#b57315}

@@ -379,7 +379,7 @@ function finishExam(){
   const box=document.getElementById('examResult');
   box.innerHTML=`<div class="result">
     <div class="mini" style="opacity:.9">نتيجتك</div>
-    <div class="big">${score} / ${EXAM.length}</div>
+    <div class="big" dir="ltr">${score} / ${EXAM.length}</div>
     <div class="grade">${pct}% — ${grade}</div>
     <div class="msg">${wrong.length? 'راجع الإجابات الغلط تحت قبل الامتحان الحقيقي.':'ما شاء الله، كل الإجابات صح!'}</div>
   </div>`;
@@ -409,4 +409,5 @@ document.addEventListener('DOMContentLoaded',()=>{
   const fn=document.getElementById('finishExam'); if(fn) fn.onclick=finishExam;
   const ag=document.getElementById('againExam'); if(ag) ag.onclick=()=>{document.getElementById('examIntro').style.display='block';document.getElementById('examWrap').style.display='none';document.getElementById('examResult').innerHTML='';window.scrollTo({top:0});};
   const h=location.hash.replace('#',''); if(h&&document.getElementById(h)) go(h);
+  window.addEventListener('hashchange',()=>{const k=location.hash.replace('#',''); if(k&&document.getElementById(k)) go(k);});
 });
